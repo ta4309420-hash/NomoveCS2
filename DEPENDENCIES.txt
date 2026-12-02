@@ -1,0 +1,2 @@
+Dear ImGui is fetched from https://github.com/ocornut/imgui (MIT license) by CMake FetchContent.
+DirectX 11 headers/libraries are provided by the Windows SDK installed with Visual Studio.
